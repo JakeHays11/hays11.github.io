@@ -640,3 +640,34 @@ footer {
     }
 }
 
+/* =========================================
+   15. RESPONSIVE DESIGN - DESKTOP
+   ========================================= */
+
+@media (min-width: 900px) {
+
+    html {
+        scroll-padding-top: 90px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.1fr 1fr;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+

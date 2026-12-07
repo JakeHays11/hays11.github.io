@@ -497,3 +497,29 @@ button:focus-visible {
     aspect-ratio: 16 / 9;
     object-fit: cover;
 }
+
+/* =========================================
+   10. CREATIVE PROCESS
+   ========================================= */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+.process-card {
+    padding: 25px;
+    background-color: var(--surface);
+    border-top: 3px solid var(--accent);
+}
+
+.process-card span {
+    display: block;
+    margin-bottom: 15px;
+    color: var(--accent-light);
+    font-size: 2rem;
+    font-weight: bold;
+}

@@ -25,3 +25,96 @@
     --section-spacing: clamp(3rem, 8vw, 7rem);
     --transition: 0.3s ease;
 }
+
+/* =========================================
+   2. GLOBAL STYLES
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--body-font);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    line-height: 1.15;
+}
+
+h1,
+h2 {
+    font-family: var(--heading-font);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: clamp(4rem, 12vw, 9rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 5vw, 4rem);
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+p {
+    color: var(--muted-text);
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 90%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.section {
+    padding: var(--section-spacing) 0;
+}
+
+.alternate {
+    background-color: var(--alternate);
+}
+
+.eyebrow {
+    color: var(--accent-light);
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-intro {
+    max-width: 650px;
+    margin-bottom: 2rem;

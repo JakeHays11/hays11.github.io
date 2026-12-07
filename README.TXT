@@ -3,3 +3,6 @@ live link:
 
 The colors that I have decided to use are: Black, red, pink, white, and 
 
+
+Style.Css= <!--- USED CHATGPT- CREDITS FOR AI --- !>
+

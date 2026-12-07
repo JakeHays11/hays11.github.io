@@ -547,4 +547,28 @@ button:focus-visible {
 .contact-buttons {
     justify-content: center;
 }
+/* =========================================
+   12. FOOTER
+   ========================================= */
+
+footer {
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-content p {
+    margin: 0;
+}
+
+.footer-content a:hover {
+    color: var(--accent-light);
+}
 

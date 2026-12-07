@@ -389,3 +389,111 @@ button:focus-visible {
     font-size: 1.5rem;
     font-weight: bold;
 }
+
+/* =========================================
+   9. FEATURED PROJECTS
+   ========================================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    overflow: hidden;
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.project-card:hover,
+.project-card:focus-within {
+    transform: translateY(-5px);
+    border-color: var(--accent-light);
+    box-shadow: 0 10px 30px rgba(220, 38, 38, 0.15);
+}
+
+.project-art {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    aspect-ratio: 16 / 9;
+    padding: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #461717,
+        #101010
+    );
+
+    border-bottom: 1px solid var(--border);
+}
+
+.project-art span {
+    font-size: 2rem;
+    color: var(--accent-light);
+}
+
+.project-art strong {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    letter-spacing: 2px;
+}
+
+.editing {
+    background: linear-gradient(
+        135deg,
+        #302020,
+        #111111
+    );
+}
+
+.interview {
+    background: linear-gradient(
+        135deg,
+        #383838,
+        #111111
+    );
+}
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 25px;
+}
+
+.project-link {
+    margin-top: auto;
+    padding-top: 15px;
+    color: var(--accent-light);
+    font-weight: bold;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/* Styles for YouTube embeds and interview videos */
+
+.project-card iframe,
+.project-card video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    background-color: black;
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}

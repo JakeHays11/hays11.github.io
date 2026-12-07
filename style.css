@@ -486,9 +486,14 @@ button:focus-visible {
 
 .project-card iframe,
 .project-card video {
+    display: block;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    max-width: 500px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: 20px auto;
     border: none;
+    border-radius: 10px;
     background-color: black;
 }
 

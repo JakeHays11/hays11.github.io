@@ -572,3 +572,52 @@ footer {
     color: var(--accent-light);
 }
 
+/* =========================================
+   13. ANIMATIONS
+   ========================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeIn 0.8s ease-out both;
+}
+
+.hero-art {
+    animation: fadeIn 1s ease-out both;
+}
+
+/* Scroll animations for supported browsers */
+
+@supports (animation-timeline: view()) {
+
+    .project-card,
+    .skill-card,
+    .process-card {
+        animation: scrollReveal linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 30%;
+    }
+
+    @keyframes scrollReveal {
+        from {
+            opacity: 0.25;
+            translate: 0 15px;
+        }
+
+        to {
+            opacity: 1;
+            translate: 0 0;
+        }
+    }
+}
+

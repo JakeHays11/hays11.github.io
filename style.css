@@ -621,3 +621,22 @@ footer {
     }
 }
 
+/* =========================================
+   14. RESPONSIVE DESIGN - TABLETS
+   ========================================= */
+
+@media (min-width: 600px) {
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+

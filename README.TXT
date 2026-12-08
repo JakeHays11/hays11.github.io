@@ -12,7 +12,7 @@ Black,
   white
   maroon
   light blue
-  
+
 
 About me image I used: Photo I took in another class
 
@@ -20,6 +20,10 @@ About me image I used: Photo I took in another class
 Style.Css= <!--- USED CHATGPT- CREDITS FOR AI --- !>
 
 
+Light house scores:
 
+Accessibility: 96
+Performance: 98
+Seo: 100
 
 

@@ -618,12 +618,9 @@ footer {
     }
 }
 
-.hero-content {
-    animation: fadeIn 0.8s ease-out both;
-}
-
+.hero-content,
 .hero-art {
-    animation: fadeIn 1s ease-out both;
+    animation: none;
 }
 
 /* Scroll animations for supported browsers */

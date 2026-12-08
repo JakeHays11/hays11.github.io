@@ -17,6 +17,8 @@ Black,
 About me image I used: Photo I took in another class
 
 
+
+
 Style.Css= <!--- USED CHATGPT- CREDITS FOR AI --- !>
 
 
@@ -25,5 +27,8 @@ Light house scores:
 Accessibility: 96
 Performance: 98
 Seo: 100
+
+
+Camera Photo in beginning of website: !AI Helped Create!
 
 
